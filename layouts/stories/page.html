@@ -1,5 +1,5 @@
 {{- define "inline_head" -}}
-    {{- with resources.Get "script/parent/latest/head.scss" -}}
+    {{- with resources.Get "script/modul/stories/head.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt -}}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -21,7 +21,7 @@
 {{- end -}}
 
 {{- define "inline_foot" -}}
-    {{- with resources.Get "script/parent/latest/defe.scss" -}}
+    {{- with resources.Get "script/modul/stories/defe.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/latest.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

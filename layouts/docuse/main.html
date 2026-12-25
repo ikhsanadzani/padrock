@@ -1,6 +1,6 @@
 {{- define "inline_head" -}}
 
-    {{- with resources.Get "script/model/docuse/head.scss" -}}
+    {{- with resources.Get "script/modul/docuse/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
         {{ $css := . | css.Sass $opt }}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -25,7 +25,7 @@
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}
 
-    {{- with resources.Get "script/model/docuse/defe.js" -}}
+    {{- with resources.Get "script/modul/docuse/defe.js" -}}
         {{- $jsx := . -}}
         {{- if hugo.IsProduction -}}
         {{- $jsx = . | minify | fingerprint -}}
