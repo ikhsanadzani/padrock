@@ -19,8 +19,8 @@
     }
 
     .controls {
-        inset-block-end: 0.75rem;
-        inset-inline-start: 0.75rem;
+        inset-block-end: var(--gr-sm);
+        inset-inline-start: var(--gr-sm);
         opacity: 0.85;
         transition: opacity 0.16s ease;
     }

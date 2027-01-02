@@ -1,5 +1,5 @@
 {{- with .Params.rice_1 -}}
-  <section class="rices xs:mb-8 md:mb-12" aria-label="{{ .label | default "Preview video" }}">
+  <section class="rices mb-xl" aria-label="{{ .label | default "Preview video" }}">
     <div class="stage relative mx-auto">
       <div class="frame relative round-2xl shadow-md">
         <video
@@ -13,7 +13,7 @@
           <source src="{{ .src | relURL }}" type="video/mp4">
         </video>
 
-        <div class="controls absolute flex z-10 xs:gap-2 md:gap-3">
+        <div class="controls absolute flex z-10 gap-xs">
           <button type="button" class="ctrl-btn grid items-center justify-center round-lg" data-action="toggle" aria-label="Play video" aria-pressed="false">
             <i class="ph ph-play-circle xs:text-lg md:text-xl" aria-hidden="true"></i>
           </button>
@@ -28,7 +28,7 @@
       </div>
 
       {{- with .credit -}}
-        <a class="credit inline-block fw-500 xs:mt-2 xs:px-2 xs:text-xs md:text-sm" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+        <a class="credit inline-block fw-500 mt-xs px-xs xs:text-xs md:text-sm" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
           {{ .label }}
         </a>
       {{- end -}}
